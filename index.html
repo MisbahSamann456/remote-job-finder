@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Remote Job Finder</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+
+    <!-- LOADER -->
+    <div id="loader">
+        <div class="loader-content">
+            <h1 class="loader-title">💼 Job Finder</h1>
+            <div class="wave">
+                <span></span><span></span><span></span><span></span><span></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- APP -->
+    <div id="app" class="hidden">
+
+        <header>
+            <h1>💼 Remote Job Finder</h1>
+
+            <div class="controls">
+                <input type="text" id="searchInput" placeholder="Search jobs... 🔍">
+
+                <select id="categoryFilter">
+                    <option value="">All Categories</option>
+                </select>
+
+                <select id="salaryFilter">
+                    <option value="">All Salaries</option>
+                    <option value="50000">50k+</option>
+                    <option value="100000">100k+</option>
+                    <option value="150000">150k+</option>
+                </select>
+
+                <button id="themeToggle">🌙</button>
+            </div>
+        </header>
+
+        <div id="jobsContainer"></div>
+
+        <div id="pagination"></div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
